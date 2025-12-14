@@ -1,0 +1,17 @@
+# Dependency directories (safety net if installed in root)
+node_modules/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables (Safety net)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories (VS Code, etc.)
+.vscode/
+.idea/
