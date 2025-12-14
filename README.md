@@ -2,7 +2,7 @@
 
 
 
-**FinSight** is a secure, full-stack personal finance platform designed to help users take control of their money. It allows individuals to track expenses, set monthly budgets for specific categories, and visualize spending habits through interactive charts. The application features robust JWT authentication, a responsive modern UI with Dark Mode, and a powerful analytics engine.
+**FinSight** is a secure, full-stack personal finance platform designed to help users take control of their money. It allows individuals to track expenses, set monthly budgets for specific categories, and visualize spending habits through interactive charts. The application features robust JWT authentication, a responsive modern UI, and a powerful analytics engine.
 
 ## ✨ Features
 
